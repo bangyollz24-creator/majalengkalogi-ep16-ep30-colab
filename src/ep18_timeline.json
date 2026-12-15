@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep18",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... salah satu anggota BPUPKI perumus kemerdekaan Indonesia sekaligus Pahlawan Nasional ternyata adalah ulama besar asli Majalengka!",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Tahu nggak... salah satu anggota BPUPKI perumus kemerdekaan Indonesia sekaligus Pahlawan Nasional ternyata adalah ulama besar asli Majalengka!",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Beliau adalah Kiai Haji Abdul Halim, lahir di Majalengka pada 26 Juni 1887. Nama beliau diabadikan menjadi jalan utama di pusat kota.",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Beliau adalah Kiai Haji Abdul Halim, lahir di Majalengka pada 26 Juni 1887. Nama beliau diabadikan menjadi jalan utama di pusat kota.",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Pada April 1932, beliau teh mendirikan Pesantren Santi Asromo di Pasirayu, Kecamatan Sindang, dengan konsep unik memadukan ilmu agama dan kemandirian bertani!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Pada April 1932, beliau teh mendirikan Pesantren Santi Asromo di Pasirayu, Kecamatan Sindang, dengan konsep unik memadukan ilmu agama dan kemandirian bertani!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Kiai Haji Abdul Halim juga merupakan pendiri Persatuan Umat Islam atau PUI, serta aktif di Panitia Pembelaan Negara BPUPKI tahun 1945.",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Kiai Haji Abdul Halim juga merupakan pendiri Persatuan Umat Islam atau PUI, serta aktif di Panitia Pembelaan Negara BPUPKI tahun 1945.",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Atas jasa besarnya bagi pendidikan dan kemerdekaan bangsa, pemerintah resmi menganugerahi gelar Pahlawan Nasional pada 6 November 2008.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Atas jasa besarnya bagi pendidikan dan kemerdekaan bangsa, pemerintah resmi menganugerahi gelar Pahlawan Nasional pada 6 November 2008.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Sosok teladan dari tanah sendiri, warisan Kiai Haji Abdul Halim mah patut dibanggakan pisan atuh! Akang dan teteh pernah ke Santi Asromo? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Sosok teladan dari tanah sendiri, warisan Kiai Haji Abdul Halim mah patut dibanggakan pisan atuh! Akang dan teteh pernah ke Santi Asromo? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

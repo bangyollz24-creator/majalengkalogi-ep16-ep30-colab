@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep27",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Lagi cari tempat healing sejuk yang dikelilingi hutan pinus tinggi dan punya kolam air terjun alami sebening kaca? Di kaki Ciremai ada banget!",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Lagi cari tempat healing sejuk yang dikelilingi hutan pinus tinggi dan punya kolam air terjun alami sebening kaca? Di kaki Ciremai ada banget!",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Curug Cipeuteuy di Desa Bantaragung, Kecamatan Sindangwangi. Kawasan hutannya masuk langsung ke dalam zona Taman Nasional Gunung Ciremai!",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Namanya Curug Cipeuteuy di Desa Bantaragung, Kecamatan Sindangwangi. Kawasan hutannya masuk langsung ke dalam zona Taman Nasional Gunung Ciremai!",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Meski tinggi air terjunnya teh cuma sekitar lima sampai tujuh meter, aliran airnya lembut banget dan jatuh ke kolam berundak alami yang super jernih!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Meski tinggi air terjunnya teh cuma sekitar lima sampai tujuh meter, aliran airnya lembut banget dan jatuh ke kolam berundak alami yang super jernih!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Karena arusnya bersahabat dan dikelilingi bebatuan rapi, kolam alami di bawah curug ini aman dipakai berendam maupun main air bareng keluarga.",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Karena arusnya bersahabat dan dikelilingi bebatuan rapi, kolam alami di bawah curug ini aman dipakai berendam maupun main air bareng keluarga.",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Selain main air, rimbunnya hutan pinus TNGC di sekitarnya bikin lokasi ini pas banget buat trekking ringan, berfoto, sampai berkemah di udara pegunungan.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Selain main air, rimbunnya hutan pinus TNGC di sekitarnya bikin lokasi ini pas banget buat trekking ringan, berfoto, sampai berkemah di udara pegunungan.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Air pegunungan jernih di bawah rindangnya pinus, Curug Cipeuteuy mah adem pisan atuh! Akang dan teteh pernah berendam di sini? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Air pegunungan jernih di bawah rindangnya pinus, Curug Cipeuteuy mah adem pisan atuh! Akang dan teteh pernah berendam di sini? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

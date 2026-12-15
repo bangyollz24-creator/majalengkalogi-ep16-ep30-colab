@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep17",
+  "slug": "ep17_rahasia_kota_angin_majalengka",
+  "compositionId": "MajalengkalogiEp17",
+  "outputName": "majalengkalogi_ep17_rahasia_kota_angin_majalengka_final.mp4",
+  "maxDurationSec": 80.0,
+  "brand": "MAJALENGKALOGI",
+  "pillTag": "DI MAJALENGKA,",
+  "pillOutro": "DI MAJALENGKA, ...",
+  "tagline": "Ilmu & cerita tentang Majalengka.",
+  "ctaQuestion": "Akang dan teteh paling ingat kencangnya angin Majalengka di bulan apa? Komen ya!",
+  "sourcesText": "Sumber data: BMKG Stasiun Meteorologi Kertajati · OpenStreetMap",
+  "attributionLine1": "Citra: Esri World Imagery · Koridor Gunung Ciremai → Dataran Majalengka–Kertajati: © OSM (ODbL)",
+  "attributionLine2": "Fenomena Angin Kumbang (Angin Föhn) · BMKG Kertajati · Puncak Kemarau 26–32 Knot (48–60 km/jam)",
+  "geminiTtsModel": "gemini-3.1-flash-tts-preview",
+  "geminiTtsStyle": "Gaya narator perempuan halus, lembut, santai, penasaran dan renyah seperti sahabat menjelaskan sains cuaca dalam Bahasa Indonesia percakapan natural (~70 detik). Selingan Sunda Majalengka ringan (teh, mah, pisan atuh, akang dan teteh) dibacakan lembut menyatu alami.",
+  "geminiVoiceName": "Despina",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Pernah penasaran nggak... kenapa sih Kabupaten Majalengka sejak dulu lekat banget dengan julukan legendaris Kota Angin?",
+      "ttsText": "Pernah penasaran nggak... kenapa sih Kabupaten Majalengka sejak dulu lekat banget dengan julukan legendaris Kota Angin?",
+      "ttsStyle": "Pembuka lembut penuh rasa ingin tahu; jeda napas halus di titik tiga, naik manis di 'Kota Angin?'."
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Ternyata ini bukan sekadar julukan biasa! Menurut BMKG Stasiun Meteorologi Kertajati, penyebab utamanya adalah posisi geografis Majalengka di kaki Gunung Ciremai.",
+      "ttsText": "Ternyata ini bukan sekadar julukan biasa! Menurut BMKG Stasiun Meteorologi Kertajati, penyebab utamanya adalah posisi geografis Majalengka di kaki Gunung Ciremai.",
+      "ttsStyle": "Nada menjelaskan sains populer yang jernih lembut; jelas pada BMKG Kertajati dan Gunung Ciremai."
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Saat kemarau Juli sampai Oktober, bertiup Angin Kumbang atau warga lokal teh menyebutnya angin lalakina, yaitu angin Föhn yang menuruni lereng Ciremai!",
+      "ttsText": "Saat kemarau Juli sampai Oktober, bertiup Angin Kumbang atau warga lokal teh menyebutnya angin lalakina, yaitu angin fon yang menuruni lereng Ciremai!",
+      "ttsStyle": "Nada bercerita menarik; selingan 'teh' meluncur lembut alami, lafalkan 'angin lalakina' dan 'angin fon' jelas."
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Normalnya kecepatan angin di Majalengka berkisar enam sampai sepuluh knot, atau sebelas sampai sembilan belas kilometer per jam.",
+      "ttsText": "Normalnya kecepatan angin di Majalengka berkisar enam sampai sepuluh knot, atau sebelas sampai sembilan belas kilometer per jam.",
+      "ttsStyle": "Nada data jernih; jelas pada enam sampai sepuluh knot dan sebelas sampai sembilan belas kilometer per jam."
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Tapi saat puncak Angin Kumbang tiba, BMKG mencatat embusannya sering menembus dua puluh enam hingga tiga puluh dua knot, alias enam puluh kilometer per jam!",
+      "ttsText": "Tapi saat puncak Angin Kumbang tiba, BMKG mencatat embusannya sering menembus dua puluh enam hingga tiga puluh dua knot, alias enam puluh kilometer per jam!",
+      "ttsStyle": "Nada kagum pada kekuatan alam; penekanan manis di 26–32 knot dan 60 kilometer per jam."
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Pantas saja jemuran cepat kering dan debu sering berterbangan, Majalengka mah Kota Angin asli atuh! Akang dan teteh paling terasa kencangnya bulan apa? Komen ya!",
+      "ttsText": "Pantas saja jemuran cepat kering dan debu sering berterbangan, Majalengka mah Kota Angin asli atuh! Akang dan teteh paling terasa kencangnya bulan apa? Komen ya!",
+      "ttsStyle": "Penutup akrab sedikit jenaka hangat; 'mah Kota Angin asli atuh' lembut alami."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep20",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... di kaki utara Gunung Ciremai ada telaga alami yang airnya sebening kaca sampai dasar dan ribuan ikannya kelihatan jelas!",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Tahu nggak... di kaki utara Gunung Ciremai ada telaga alami yang airnya sebening kaca sampai dasar dan ribuan ikannya kelihatan jelas!",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Telaga Herang di Kecamatan Sindangwangi. Uniknya, telaga ini berada tepat di perbatasan tiga desa: Lengkong Kulon, Jerukleueut, dan Padaherang!",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Namanya Telaga Herang di Kecamatan Sindangwangi. Uniknya, telaga ini berada tepat di perbatasan tiga desa: Lengkong Kulon, Jerukleueut, dan Padaherang!",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Dalam bahasa Sunda, herang teh berarti jernih. Kejernihannya berasal dari mata air bawah tanah Gunung Ciremai yang mengalir segar sepanjang tahun!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Dalam bahasa Sunda, herang teh berarti jernih. Kejernihannya berasal dari mata air bawah tanah Gunung Ciremai yang mengalir segar sepanjang tahun!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Di dalam telaga hidup ribuan ikan air tawar yang dibiarkan bebas. Pengunjung hanya boleh memberi makan dan dilarang keras memancing atau menangkapnya!",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Di dalam telaga hidup ribuan ikan air tawar yang dibiarkan bebas. Pengunjung hanya boleh memberi makan dan dilarang keras memancing atau menangkapnya!",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Selain bersantai di tepian rindang, pengunjung juga bisa naik perahu bebek atau menyusuri ketenangan air telaga berlatar bukit hijau Sindangwangi.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Selain bersantai di tepian rindang, pengunjung juga bisa naik perahu bebek atau menyusuri ketenangan air telaga berlatar bukit hijau Sindangwangi.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Airnya dingin menyegarkan dan dijaga bareng tiga desa, Telaga Herang mah herang pisan atuh! Akang dan teteh pernah main ke sini? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Airnya dingin menyegarkan dan dijaga bareng tiga desa, Telaga Herang mah herang pisan atuh! Akang dan teteh pernah main ke sini? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

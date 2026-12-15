@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep19",
+  "slug": "ep19_curug_ibun_pelangi_argapura",
+  "compositionId": "MajalengkalogiEp19",
+  "outputName": "majalengkalogi_ep19_curug_ibun_pelangi_argapura_final.mp4",
+  "maxDurationSec": 80.0,
+  "brand": "MAJALENGKALOGI",
+  "pillTag": "DI MAJALENGKA,",
+  "pillOutro": "DI MAJALENGKA, ...",
+  "tagline": "Ilmu & cerita tentang Majalengka.",
+  "ctaQuestion": "Akang dan teteh sudah pernah melihat langsung sinar pelangi di Curug Ibun Pelangi? Komen ya!",
+  "sourcesText": "Sumber data: Kemenparekraf RI · Pemprov Jawa Barat · Desa Sukasari Kaler · OpenStreetMap & OSRM",
+  "attributionLine1": "Citra: Esri World Imagery · Koridor Kota Majalengka–Sukasari Kaler (Argapura): © OSM (ODbL)",
+  "attributionLine2": "Curug Ibun Pelangi · Desa Sukasari Kaler, Argapura (-6.8935, 108.3208) · Tebing Lava ±20 m",
+  "geminiTtsModel": "gemini-3.1-flash-tts-preview",
+  "geminiTtsStyle": "Gaya narator perempuan halus, lembut, santai, segar dan penuh takjub petualangan alam dalam Bahasa Indonesia percakapan natural (~70 detik). Selingan Sunda Majalengka ringan (teh, mah, geulis pisan atuh, akang dan teteh) dibacakan lembut menyatu alami.",
+  "geminiVoiceName": "Despina",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... di lereng Gunung Ciremai ada celah tebing batu lava setinggi dua puluh meter yang dijuluki Green Canyon-nya Majalengka!",
+      "ttsText": "Tahu nggak... di lereng Gunung Ciremai ada celah tebing batu lava setinggi dua puluh meter yang dijuluki Green Canyon-nya Majalengka!",
+      "ttsStyle": "Pembuka lembut penuh rasa kagum; jeda napas halus di titik tiga, penekanan manis pada dua puluh meter dan Green Canyon."
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Curug Ibun Pelangi di Desa Sukasari Kaler, Kecamatan Argapura. Letaknya searah dengan jalur menuju Terasering Panyaweuyan di perbukitan sejuk.",
+      "ttsText": "Namanya Curug Ibun Pelangi di Desa Sukasari Kaler, Kecamatan Argapura. Letaknya searah dengan jalur menuju Terasering Panyaweuyan di perbukitan sejuk.",
+      "ttsStyle": "Penunjuk peta yang mengalir segar; jelas pada Curug Ibun Pelangi, Sukasari Kaler, Argapura."
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Aliran sungainya teh terjepit di antara dua dinding batu andesit raksasa yang dramatis, membentuk lorong alam megah penuh lumut hijau!",
+      "ttsText": "Aliran sungainya teh terjepit di antara dua dinding batu andesit raksasa yang dramatis, membentuk lorong alam megah penuh lumut hijau!",
+      "ttsStyle": "Nada kagum visual; selingan 'teh' meluncur lembut alami, artikulasi jernih pada batu andesit raksasa."
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Nama Ibun berarti kabut atau embun. Saat sinar matahari pagi atau sore menembus celah tebing, percikan airnya membiaskan pelangi alami!",
+      "ttsText": "Nama Ibun berarti kabut atau embun. Saat sinar matahari pagi atau sore menembus celah tebing, percikan airnya membiaskan pelangi alami!",
+      "ttsStyle": "Nada magis lembut; tekankan Ibun, sinar matahari pagi, dan pelangi alami."
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Untuk mencapai dasar ngarai, pengunjung menuruni anak tangga menyusuri aliran sungai jernih sambil menikmati udara pegunungan Argapura yang dingin segar.",
+      "ttsText": "Untuk mencapai dasar ngarai, pengunjung menuruni anak tangga menyusuri aliran sungai jernih sambil menikmati udara pegunungan Argapura yang dingin segar.",
+      "ttsStyle": "Nada santai mengalir menikmati suasana alam sejuk."
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Perpaduan tebing purba, embun segar, dan bias cahaya matahari, Curug Ibun Pelangi mah geulis pisan atuh! Akang dan teteh pernah foto di sini? Komen ya!",
+      "ttsText": "Perpaduan tebing purba, embun segar, dan bias cahaya matahari, Curug Ibun Pelangi mah geulis pisan atuh! Akang dan teteh pernah foto di sini? Komen ya!",
+      "ttsStyle": "Penutup hangat ramah; 'mah geulis pisan atuh' meluncur lembut alami."
+    }
+  ]
+}

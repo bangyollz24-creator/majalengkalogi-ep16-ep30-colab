@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep22",
+  "slug": "ep22_gunung_karang_pancurendang",
+  "compositionId": "MajalengkalogiEp22",
+  "outputName": "majalengkalogi_ep22_gunung_karang_pancurendang_final.mp4",
+  "maxDurationSec": 80.0,
+  "brand": "MAJALENGKALOGI",
+  "pillTag": "DI MAJALENGKA,",
+  "pillOutro": "DI MAJALENGKA, ...",
+  "tagline": "Ilmu & cerita tentang Majalengka.",
+  "ctaQuestion": "Akang dan teteh sudah pernah melihat sunset dari puncak Taman Batu Gunung Karang? Komen ya!",
+  "sourcesText": "Sumber data: Kemenparekraf RI · Pemkab Majalengka · Kel. Babakan Jawa · OpenStreetMap & OSRM",
+  "attributionLine1": "Citra: Esri World Imagery · Koridor Kota Majalengka–Babakan Jawa (Pancurendang): © OSM (ODbL)",
+  "attributionLine2": "Taman Batu Gunung Karang · Blok Pancurendang, Babakan Jawa, Majalengka (-6.8712, 108.2108)",
+  "geminiTtsModel": "gemini-3.1-flash-tts-preview",
+  "geminiTtsStyle": "Gaya narator perempuan halus, lembut, santai, penuh rasa kagum pada formasi batu alam purba dalam Bahasa Indonesia percakapan natural (~70 detik). Selingan Sunda Majalengka ringan (teh, mah, unik pisan atuh, akang dan teteh) dibacakan lembut menyatu alami.",
+  "geminiVoiceName": "Despina",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... cuma dua puluh menit dari pusat Kota Majalengka, ada bukit penuh tumpukan batu purba raksasa yang dijuluki kawasan Seribu Goa!",
+      "ttsText": "Tahu nggak... cuma dua puluh menit dari pusat Kota Majalengka, ada bukit penuh tumpukan batu purba raksasa yang dijuluki kawasan Seribu Goa!",
+      "ttsStyle": "Pembuka lembut penuh rasa ingin tahu; jeda napas halus di titik tiga, penekanan pada Seribu Goa."
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Taman Batu Gunung Karang di Blok Pancurendang, Kelurahan Babakan Jawa, Kecamatan Majalengka. Jaraknya hanya sekitar enam sampai tujuh kilometer dari kota!",
+      "ttsText": "Namanya Taman Batu Gunung Karang di Blok Pancurendang, Kelurahan Babakan Jawa, Kecamatan Majalengka. Jaraknya hanya sekitar enam sampai tujuh kilometer dari kota!",
+      "ttsStyle": "Penunjuk peta santai dekat kota; jelas pada Pancurendang, Babakan Jawa, enam sampai tujuh kilometer."
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Berada di kawasan hutan pinus Perhutani, celah-celah batu besar di sini teh membentuk banyak rongga goa alami yang dulu jadi tempat persembunyian pejuang!",
+      "ttsText": "Berada di kawasan hutan pinus Perhutani, celah-celah batu besar di sini teh membentuk banyak rongga goa alami yang dulu jadi tempat persembunyian pejuang!",
+      "ttsStyle": "Nada bercerita geologi & sejarah ringan; selingan 'teh' meluncur lembut alami."
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Secara geologi, gugusan batu ini lahir dari dinamika vulkanis purba, sementara cerita rakyat Sunda mengaitkannya dengan kisah legenda Sangkuriang.",
+      "ttsText": "Secara geologi, gugusan batu ini lahir dari dinamika vulkanis purba, sementara cerita rakyat Sunda mengaitkannya dengan kisah legenda Sangkuriang.",
+      "ttsStyle": "Nada informatif menarik; jelas pada dinamika vulkanis purba dan legenda Sangkuriang."
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Dari puncak tebing batunya, pengunjung bisa menatap indahnya lembah hijau Sungai Cilutung sekaligus berburu sunrise maupun sunset tanpa perlu pergi jauh.",
+      "ttsText": "Dari puncak tebing batunya, pengunjung bisa menatap indahnya lembah hijau Sungai Cilutung sekaligus berburu sunrise maupun sunset tanpa perlu pergi jauh.",
+      "ttsStyle": "Nada hangat menikmati panorama bukit."
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Dekat banget dari kota tapi pemandangannya megah, Gunung Karang Pancurendang mah unik pisan atuh! Akang dan teteh pernah main ke sini? Komen ya!",
+      "ttsText": "Dekat banget dari kota tapi pemandangannya megah, Gunung Karang Pancurendang mah unik pisan atuh! Akang dan teteh pernah main ke sini? Komen ya!",
+      "ttsStyle": "Penutup hangat ramah; 'mah unik pisan atuh' meluncur lembut alami."
+    }
+  ]
+}

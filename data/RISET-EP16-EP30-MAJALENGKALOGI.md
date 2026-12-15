@@ -1,0 +1,26 @@
+# RISET TERVERIFIKASI — MAJALENGKALOGI EPISODE 16–30
+
+Disusun: 14 Desember 2026  
+Standar: `FLOW-TETAP-MAJALENGKALOGI.md` — durasi ketat **`<= 80,0 detik` (1 menit 20 detik)**, narasi target **118–132 kata** (`~62–70 detik` VO + `3,8 detik` outro = **`66–74 detik`**), suara `Despina` (`gemini-3.1-flash-tts-preview`), 90–95% Bahasa Indonesia santai natural + 2–4 selingan Sunda Majalengka ringan (`teh`, `mah`, `atuh`, `pisan`, `akang dan teteh`).
+
+---
+
+## Ringkasan 15 Episode (Ep 16–30)
+
+| Ep | Slug | Topik Utama | Fakta Kunci Terverifikasi | Koordinat Utama |
+| :--- | :--- | :--- | :--- | :--- |
+| **16** | `ep16_bijb_kertajati_majalengka` | BIJB Kertajati — Bandara Raksasa Jawa Barat | Luas lahan ±1.800 ha, runway 3.000 m × 60 m (wide-body Boeing 777), diresmikan Mei 2018, terhubung langsung Bandung via Tol Cisumdawu (Juli 2023). | `-6.6528, 108.1653` |
+| **17** | `ep17_rahasia_kota_angin_majalengka` | Kenapa Majalengka Dijuluki "Kota Angin"? | Efek Angin Kumbang (Angin Föhn / *angin lalakina*) menuruni lereng utara Gn. Ciremai saat kemarau (Jul–Okt). Data BMKG Kertajati: normal 6–10 knot (11–19 km/jam), puncak 26–32 knot (48–60 km/jam). | `-6.8364, 108.2275` / `-6.8920, 108.4067` |
+| **18** | `ep18_kh_abdul_halim_santi_asromo` | KH Abdul Halim & Pesantren Santi Asromo | Lahir Majalengka 26 Juni 1887 – wafat 7 Mei 1962; pendiri PUI (fusi 1952), anggota BPUPKI 1945, dirikan Santi Asromo (Pasirayu, Sindang, April 1932), Pahlawan Nasional 6 Nov 2008. | `-6.8278, 108.2995` (Pasirayu, Sindang) |
+| **19** | `ep19_curug_ibun_pelangi_argapura` | Curug Ibun Pelangi ("Green Canyon" Majalengka) | Desa Sukasari Kaler, Kec. Argapura; celah dua dinding tebing batu lava/andesit ±20 m; bias sinar matahari pagi/sore pada percikan embun (*ibun*) membentuk pelangi alami. | `-6.8935, 108.3208` |
+| **20** | `ep20_telaga_herang_sindangwangi` | Telaga Herang — Air Sebening Kaca di 3 Desa | Perbatasan Desa Lengkong Kulon, Jerukleueut & Padaherang, Kec. Sindangwangi; *herang* = jernih; mata air alami kaki Gn. Ciremai, ribuan ikan dilarang dipancing. | `-6.8096, 108.3536` |
+| **21** | `ep21_jalur_kereta_mati_kadipaten` | Jalur Kereta Api Mati Cirebon–Kadipaten (1901–1978) | Dibangun SCS, dibuka 29 Des 1901 sepanjang 48,6 km (Cirebon–Sumberjaya–Jatiwangi–Kadipaten), tulang punggung angkutan gula PG Jatiwangi & PG Kadipaten; ditutup 22 Juli 1978. | `-6.7689, 108.1650` (Kadipaten) / `-6.7305, 108.2670` (Jatiwangi) |
+| **22** | `ep22_gunung_karang_pancurendang` | Taman Batu Gunung Karang Pancurendang ("Seribu Goa") | Blok Pancurendang, Kel. Babakan Jawa, Kec. Majalengka (6–7 km dari kota); gugusan batu raksasa purba & rongga "Seribu Goa", area pinus Perhutani, legenda Sangkuriang & panorama lembah Cilutung. | `-6.8712, 108.2108` |
+| **23** | `ep23_bukit_sanghyang_dora_leuwimunding` | Bukit Sanghyang Dora ("Raja Ampat"-nya Majalengka) | Desa Leuwikujang, Kec. Leuwimunding; elevasi ±385 mdpl, trekking ramah pemula 1–1,5 jam, panorama gugusan bukit hijau & megahnya Gunung Ciremai di timur. | `-6.7595, 108.3480` |
+| **24** | `ep24_alun_alun_terakota_majalengka` | Alun-Alun Terakota Majalengka & Pendopo Kota | Revitalisasi Rp18 miliar diresmikan 21 April 2021; mengangkat identitas bata terakota/tanah liat Majalengka, menyatu dengan Masjid Agung Al-Imam (abad 19) & Pendopo Bupati. | `-6.8364, 108.2275` |
+| **25** | `ep25_seni_sampyong_majalengka` | Seni Sampyong — Duel Rotan Warisan Budaya Takbenda | Berakar dari Ujungan (1960-an, Cibodas Majalengka); *Sam* (3) + *Pyong* (pukulan); rotan 60 cm, maks 3 pukulan khusus betis belakang, wasit Malandang, iringan kendang pencak, WBTb Indonesia. | `-6.8364, 108.2275` (Cibodas/Majalengka) |
+| **26** | `ep26_lumbung_bawang_merah_maja_argapura` | Lumbung Bawang Merah Argapura & Pasar Sayur Maja | Majalengka menyumbang >20% produksi bawang merah Jabar (BPS); Kec. Argapura (Sukasari Kidul) sentra dataran tinggi terbesar, didistribusikan grosir lewat Pasar Maja Selatan ke Jabodetabek & Bandung. | `-6.8895, 108.3055` (Maja) / `-6.9060, 108.3320` (Argapura) |
+| **27** | `ep27_curug_cipeuteuy_sindangwangi` | Curug Cipeuteuy & Hutan Pinus Bantaragung (TNGC) | Desa Bantaragung, Kec. Sindangwangi (zona TNGC); air terjun 5–7 m dengan kolam alami berundak sangat jernih di tengah hutan pinus sejuk lereng Ciremai. | `-6.8180, 108.3820` |
+| **28** | `ep28_bendung_rentang_jatitujuh` | Bendung Rentang Jatitujuh (1916) — Jantung Irigasi Pantura | Desa Panongan, Kec. Jatitujuh di Sungai Cimanuk; dibangun Belanda 1911–1916 & modernisasi 1982; mengairi 87.000–90.000+ ha sawah Majalengka, Cirebon & Indramayu. | `-6.6632, 108.2248` |
+| **29** | `ep29_situ_janawi_rajagaluh` | Situ Janawi — Telaga Teratai Kaki Ciremai (Desa Payung) | Desa Payung, Kec. Rajagaluh (~21–22 km dari kota); luas ±1 ha berair jernih kebiruan & penuh teratai; nama dari *Janah* (surga), jejak Kerajaan Rajagaluh & tempat uzlah pasca-1528. | `-6.8475, 108.3568` |
+| **30** | `ep30_peta_26_kecamatan_majalengka` | Peta Lengkap 26 Kecamatan Majalengka (Season Finale) | Luas 1.204,24 km² (2,71% Jabar), 26 kecamatan, 330 desa, 13 kelurahan (BPS); terbagi 3 zona: Utara dataran rendah 28,7% (19–50 m), Tengah berbukit 31,3%, Selatan pegunungan 40,0% (500–857 m+). | `-6.8364, 108.2275` (Full Regency) |

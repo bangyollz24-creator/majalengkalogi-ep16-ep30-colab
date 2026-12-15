@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep27",
+  "slug": "ep27_curug_cipeuteuy_sindangwangi",
+  "compositionId": "MajalengkalogiEp27",
+  "outputName": "majalengkalogi_ep27_curug_cipeuteuy_sindangwangi_final.mp4",
+  "maxDurationSec": 80.0,
+  "brand": "MAJALENGKALOGI",
+  "pillTag": "DI MAJALENGKA,",
+  "pillOutro": "DI MAJALENGKA, ...",
+  "tagline": "Ilmu & cerita tentang Majalengka.",
+  "ctaQuestion": "Akang dan teteh sudah pernah berendam segar di kolam alami Curug Cipeuteuy? Komen ya!",
+  "sourcesText": "Sumber data: Balai TNGC (KLHK) · Desa Wisata Bantaragung · OpenStreetMap & OSRM",
+  "attributionLine1": "Citra: Esri World Imagery · Koridor Kota Majalengka–Sindangwangi–Curug Cipeuteuy: © OSM (ODbL)",
+  "attributionLine2": "Curug Cipeuteuy · Desa Bantaragung, Sindangwangi (-6.8180, 108.3820) · Zona TNGC · Hutan Pinus",
+  "geminiTtsModel": "gemini-3.1-flash-tts-preview",
+  "geminiTtsStyle": "Gaya narator perempuan halus, lembut, santai, sejuk menenangkan seperti suara hutan pinus dan gemericik air dalam Bahasa Indonesia percakapan natural (~70 detik). Selingan Sunda Majalengka ringan (teh, mah, adem pisan atuh, akang dan teteh) dibacakan lembut menyatu alami.",
+  "geminiVoiceName": "Despina",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Lagi cari tempat healing sejuk yang dikelilingi hutan pinus tinggi dan punya kolam air terjun alami sebening kaca? Di kaki Ciremai ada banget!",
+      "ttsText": "Lagi cari tempat healing sejuk yang dikelilingi hutan pinus tinggi dan punya kolam air terjun alami sebening kaca? Di kaki Ciremai ada banget!",
+      "ttsStyle": "Pembuka lembut menyegarkan; naik manis di tanda tanya lalu turun hangat yakin."
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Curug Cipeuteuy di Desa Bantaragung, Kecamatan Sindangwangi. Kawasan hutannya masuk langsung ke dalam zona Taman Nasional Gunung Ciremai!",
+      "ttsText": "Namanya Curug Cipeuteuy di Desa Bantaragung, Kecamatan Sindangwangi. Kawasan hutannya masuk langsung ke dalam zona Taman Nasional Gunung Ciremai!",
+      "ttsStyle": "Penunjuk peta sejuk; jelas pada Curug Cipeuteuy, Bantaragung, Sindangwangi, TNGC."
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Meski tinggi air terjunnya teh cuma sekitar lima sampai tujuh meter, aliran airnya lembut banget dan jatuh ke kolam berundak alami yang super jernih!",
+      "ttsText": "Meski tinggi air terjunnya teh cuma sekitar lima sampai tujuh meter, aliran airnya lembut banget dan jatuh ke kolam berundak alami yang super jernih!",
+      "ttsStyle": "Nada lembut menenangkan; selingan 'teh' meluncur alami, jelas pada lima sampai tujuh meter."
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Karena arusnya bersahabat dan dikelilingi bebatuan rapi, kolam alami di bawah curug ini aman dipakai berendam maupun main air bareng keluarga.",
+      "ttsText": "Karena arusnya bersahabat dan dikelilingi bebatuan rapi, kolam alami di bawah curug ini aman dipakai berendam maupun main air bareng keluarga.",
+      "ttsStyle": "Nada ramah keluarga & hangat."
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Selain main air, rimbunnya hutan pinus TNGC di sekitarnya bikin lokasi ini pas banget buat trekking ringan, berfoto, sampai berkemah di udara pegunungan.",
+      "ttsText": "Selain main air, rimbunnya hutan pinus TNGC di sekitarnya bikin lokasi ini pas banget buat trekking ringan, berfoto, sampai berkemah di udara pegunungan.",
+      "ttsStyle": "Nada santai rileks menggambarkan suasana hutan pinus."
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Air pegunungan jernih di bawah rindangnya pinus, Curug Cipeuteuy mah adem pisan atuh! Akang dan teteh pernah berendam di sini? Komen ya!",
+      "ttsText": "Air pegunungan jernih di bawah rindangnya pinus, Curug Cipeuteuy mah adem pisan atuh! Akang dan teteh pernah berendam di sini? Komen ya!",
+      "ttsStyle": "Penutup hangat akrab; 'mah adem pisan atuh' meluncur lembut alami."
+    }
+  ]
+}

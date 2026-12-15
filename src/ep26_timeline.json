@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep26",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... lebih dari dua puluh persen pasokan bawang merah di seluruh Provinsi Jawa Barat ternyata berasal dari Kabupaten Majalengka!",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Tahu nggak... lebih dari dua puluh persen pasokan bawang merah di seluruh Provinsi Jawa Barat ternyata berasal dari Kabupaten Majalengka!",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Jantung sentra dataran tingginya ada di Kecamatan Argapura, di lereng subur Gunung Ciremai, termasuk Desa Sukasari Kidul yang dijuluki Kampung Bawang Merah!",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Jantung sentra dataran tingginya ada di Kecamatan Argapura, di lereng subur Gunung Ciremai, termasuk Desa Sukasari Kidul yang dijuluki Kampung Bawang Merah!",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Tanah vulkanik Ciremai yang gembur membuat Argapura teh mampu memanen ratusan hektare bawang merah dan sayuran segar bernilai ribuan ton setiap tahunnya!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Tanah vulkanik Ciremai yang gembur membuat Argapura teh mampu memanen ratusan hektare bawang merah dan sayuran segar bernilai ribuan ton setiap tahunnya!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Semua hasil bumi lereng gunung ini bermuara di Pasar Maja Selatan, atau terkenal sebagai Pasar Sayur Maja, pusat grosir hortikultura terbesar di kawasan ini!",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Semua hasil bumi lereng gunung ini bermuara di Pasar Maja Selatan, atau terkenal sebagai Pasar Sayur Maja, pusat grosir hortikultura terbesar di kawasan ini!",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Dari sinilah truk-truk karungan bawang merah, daun bawang, dan cabai dikirim rutin menembus pasar Cirebon, Indramayu, Bandung, hingga Jakarta.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Dari sinilah truk-truk karungan bawang merah, daun bawang, dan cabai dikirim rutin menembus pasar Cirebon, Indramayu, Bandung, hingga Jakarta.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Bukan cuma cantik buat difoto, lereng Ciremai Majalengka mah jadi dapur pangan Jabar atuh! Akang dan teteh pernah belanja ke Pasar Maja? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Bukan cuma cantik buat difoto, lereng Ciremai Majalengka mah jadi dapur pangan Jabar atuh! Akang dan teteh pernah belanja ke Pasar Maja? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

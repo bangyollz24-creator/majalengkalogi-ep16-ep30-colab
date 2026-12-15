@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep17",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Pernah penasaran nggak... kenapa sih Kabupaten Majalengka sejak dulu lekat banget dengan julukan legendaris Kota Angin?",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Pernah penasaran nggak... kenapa sih Kabupaten Majalengka sejak dulu lekat banget dengan julukan legendaris Kota Angin?",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Ternyata ini bukan sekadar julukan biasa! Menurut BMKG Stasiun Meteorologi Kertajati, penyebab utamanya adalah posisi geografis Majalengka di kaki Gunung Ciremai.",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Ternyata ini bukan sekadar julukan biasa! Menurut BMKG Stasiun Meteorologi Kertajati, penyebab utamanya adalah posisi geografis Majalengka di kaki Gunung Ciremai.",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Saat kemarau Juli sampai Oktober, bertiup Angin Kumbang atau warga lokal teh menyebutnya angin lalakina, yaitu angin Föhn yang menuruni lereng Ciremai!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Saat kemarau Juli sampai Oktober, bertiup Angin Kumbang atau warga lokal teh menyebutnya angin lalakina, yaitu angin Föhn yang menuruni lereng Ciremai!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Normalnya kecepatan angin di Majalengka berkisar enam sampai sepuluh knot, atau sebelas sampai sembilan belas kilometer per jam.",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Normalnya kecepatan angin di Majalengka berkisar enam sampai sepuluh knot, atau sebelas sampai sembilan belas kilometer per jam.",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Tapi saat puncak Angin Kumbang tiba, BMKG mencatat embusannya sering menembus dua puluh enam hingga tiga puluh dua knot, alias enam puluh kilometer per jam!",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Tapi saat puncak Angin Kumbang tiba, BMKG mencatat embusannya sering menembus dua puluh enam hingga tiga puluh dua knot, alias enam puluh kilometer per jam!",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Pantas saja jemuran cepat kering dan debu sering berterbangan, Majalengka mah Kota Angin asli atuh! Akang dan teteh paling terasa kencangnya bulan apa? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Pantas saja jemuran cepat kering dan debu sering berterbangan, Majalengka mah Kota Angin asli atuh! Akang dan teteh paling terasa kencangnya bulan apa? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

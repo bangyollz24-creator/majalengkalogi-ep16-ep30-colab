@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep30",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Setelah tiga puluh episode kita keliling bareng, tahu nggak seberapa unik peta lengkap Kabupaten Majalengka kalau dilihat dari luar angkasa?",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Setelah tiga puluh episode kita keliling bareng, tahu nggak seberapa unik peta lengkap Kabupaten Majalengka kalau dilihat dari luar angkasa?",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Dengan luas seribu dua ratus empat koma dua puluh empat kilometer persegi, Majalengka terbagi menjadi dua puluh enam kecamatan, tiga ratus tiga puluh desa, dan tiga belas kelurahan!",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Dengan luas seribu dua ratus empat koma dua puluh empat kilometer persegi, Majalengka terbagi menjadi dua puluh enam kecamatan, tiga ratus tiga puluh desa, dan tiga belas kelurahan!",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Dari utara ke selatan, topografinya teh terbelah rapi jadi tiga dunia: dataran rendah utara, perbukitan tengah, sampai pegunungan tinggi di selatan!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Dari utara ke selatan, topografinya teh terbelah rapi jadi tiga dunia: dataran rendah utara, perbukitan tengah, sampai pegunungan tinggi di selatan!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Utara seperti Kertajati, Jatitujuh, dan Jatiwangi punya bandara serta sawah luas. Tengah seperti Majalengka, Rajagaluh, dan Sindangwangi kaya kota dan mata air.",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Utara seperti Kertajati, Jatitujuh, dan Jatiwangi punya bandara serta sawah luas. Tengah seperti Majalengka, Rajagaluh, dan Sindangwangi kaya kota dan mata air.",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Sementara empat puluh persen wilayah selatan—dari Argapura, Maja, Talaga, sampai Lemahsugih—adalah surga pegunungan, terasering, kebun teh, hingga puncak Ciremai!",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Sementara empat puluh persen wilayah selatan—dari Argapura, Maja, Talaga, sampai Lemahsugih—adalah surga pegunungan, terasering, kebun teh, hingga puncak Ciremai!",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Satu kabupaten rasa tiga dunia, Majalengka mah lengkap pisan atuh! Dari dua puluh enam kecamatan, akang dan teteh dari kecamatan mana? Absen di komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Satu kabupaten rasa tiga dunia, Majalengka mah lengkap pisan atuh! Dari dua puluh enam kecamatan, akang dan teteh dari kecamatan mana? Absen di komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

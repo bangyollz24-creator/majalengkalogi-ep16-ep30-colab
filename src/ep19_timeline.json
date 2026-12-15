@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep19",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... di lereng Gunung Ciremai ada celah tebing batu lava setinggi dua puluh meter yang dijuluki Green Canyon-nya Majalengka!",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Tahu nggak... di lereng Gunung Ciremai ada celah tebing batu lava setinggi dua puluh meter yang dijuluki Green Canyon-nya Majalengka!",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Curug Ibun Pelangi di Desa Sukasari Kaler, Kecamatan Argapura. Letaknya searah dengan jalur menuju Terasering Panyaweuyan di perbukitan sejuk.",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Namanya Curug Ibun Pelangi di Desa Sukasari Kaler, Kecamatan Argapura. Letaknya searah dengan jalur menuju Terasering Panyaweuyan di perbukitan sejuk.",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Aliran sungainya teh terjepit di antara dua dinding batu andesit raksasa yang dramatis, membentuk lorong alam megah penuh lumut hijau!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Aliran sungainya teh terjepit di antara dua dinding batu andesit raksasa yang dramatis, membentuk lorong alam megah penuh lumut hijau!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Nama Ibun berarti kabut atau embun. Saat sinar matahari pagi atau sore menembus celah tebing, percikan airnya membiaskan pelangi alami!",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Nama Ibun berarti kabut atau embun. Saat sinar matahari pagi atau sore menembus celah tebing, percikan airnya membiaskan pelangi alami!",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Untuk mencapai dasar ngarai, pengunjung menuruni anak tangga menyusuri aliran sungai jernih sambil menikmati udara pegunungan Argapura yang dingin segar.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Untuk mencapai dasar ngarai, pengunjung menuruni anak tangga menyusuri aliran sungai jernih sambil menikmati udara pegunungan Argapura yang dingin segar.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Perpaduan tebing purba, embun segar, dan bias cahaya matahari, Curug Ibun Pelangi mah geulis pisan atuh! Akang dan teteh pernah foto di sini? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Perpaduan tebing purba, embun segar, dan bias cahaya matahari, Curug Ibun Pelangi mah geulis pisan atuh! Akang dan teteh pernah foto di sini? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

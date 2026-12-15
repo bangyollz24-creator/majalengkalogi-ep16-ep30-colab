@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep24",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... kenapa Alun-Alun Majalengka sekarang warnanya didominasi nuansa merah bata yang estetik banget dan beda dari kota lain?",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Tahu nggak... kenapa Alun-Alun Majalengka sekarang warnanya didominasi nuansa merah bata yang estetik banget dan beda dari kota lain?",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Jawabannya adalah konsep terakota! Setelah direvitalisasi dengan anggaran sekitar delapan belas miliar rupiah, wajah barunya resmi dibuka pada 21 April 2021.",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Jawabannya adalah konsep terakota! Setelah direvitalisasi dengan anggaran sekitar delapan belas miliar rupiah, wajah barunya resmi dibuka pada 21 April 2021.",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Pemilihan material tanah liat terakota ini teh bukan sekadar estetika, tapi mengangkat roh budaya tanah dan tradisi genteng Jatiwangi kebanggaan Majalengka!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Pemilihan material tanah liat terakota ini teh bukan sekadar estetika, tapi mengangkat roh budaya tanah dan tradisi genteng Jatiwangi kebanggaan Majalengka!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Letaknya pun ikonik menyatu dengan tata ruang klasik kota: diapit Pendopo Bupati di satu sisi dan Masjid Agung Al-Imam bersejarah di sisi barat.",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Letaknya pun ikonik menyatu dengan tata ruang klasik kota: diapit Pendopo Bupati di satu sisi dan Masjid Agung Al-Imam bersejarah di sisi barat.",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Dilengkapi lapangan rumput sintetis, tribun amphiteater, air mancur, dan jalur pedestrian, alun-alun ini jadi ruang kumpul favorit warga dari sore sampai malam.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Dilengkapi lapangan rumput sintetis, tribun amphiteater, air mancur, dan jalur pedestrian, alun-alun ini jadi ruang kumpul favorit warga dari sore sampai malam.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Identitas lokal berpadu desain ruang publik modern, nongkrong di Alun-Alun Majalengka mah betah pisan atuh! Akang dan teteh suka sudut mananya? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Identitas lokal berpadu desain ruang publik modern, nongkrong di Alun-Alun Majalengka mah betah pisan atuh! Akang dan teteh suka sudut mananya? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

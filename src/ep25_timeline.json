@@ -1,0 +1,108 @@
+{
+  "episodeId": "ep25",
+  "fps": 30,
+  "durationSec": 72.2,
+  "durationInFrames": 2166,
+  "voiceProfile": "placeholder-pending-colab-tts",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... Majalengka punya seni adu ketangkasan rotan yang diakui sebagai Warisan Budaya Takbenda Indonesia, dan nama uniknya berasal dari bahasa Tionghoa!",
+      "startSec": 0.0,
+      "voStartSec": 0.1,
+      "voEndSec": 11.0,
+      "endSec": 11.4,
+      "phrases": [
+        {
+          "text": "Tahu nggak... Majalengka punya seni adu ketangkasan rotan yang diakui sebagai Warisan Budaya Takbenda Indonesia, dan nama uniknya berasal dari bahasa Tionghoa!",
+          "startSec": 0.1,
+          "endSec": 11.0
+        }
+      ]
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya kesenian Sampyong! Cikal bakalnya berakar dari permainan rakyat bernama Ujungan yang berkembang di daerah Cibodas, Kecamatan Majalengka sejak 1960-an.",
+      "startSec": 11.4,
+      "voStartSec": 11.5,
+      "voEndSec": 22.4,
+      "endSec": 22.8,
+      "phrases": [
+        {
+          "text": "Namanya kesenian Sampyong! Cikal bakalnya berakar dari permainan rakyat bernama Ujungan yang berkembang di daerah Cibodas, Kecamatan Majalengka sejak 1960-an.",
+          "startSec": 11.5,
+          "endSec": 22.4
+        }
+      ]
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Dulu Ujungan teh cukup ekstrem karena sasarannya bebas dari kepala sampai kaki. Lalu tokoh adat menertibkannya jadi maksimal tiga kali pukulan saja!",
+      "startSec": 22.8,
+      "voStartSec": 22.9,
+      "voEndSec": 33.8,
+      "endSec": 34.2,
+      "phrases": [
+        {
+          "text": "Dulu Ujungan teh cukup ekstrem karena sasarannya bebas dari kepala sampai kaki. Lalu tokoh adat menertibkannya jadi maksimal tiga kali pukulan saja!",
+          "startSec": 22.9,
+          "endSec": 33.8
+        }
+      ]
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Dari situlah penonton Tionghoa spontan menyebutnya Sampyong: Sam berarti tiga, dan Pyong berarti pukulan! Rotannya sepanjang enam puluh sentimeter khusus mengenai betis belakang.",
+      "startSec": 34.2,
+      "voStartSec": 34.3,
+      "voEndSec": 45.2,
+      "endSec": 45.6,
+      "phrases": [
+        {
+          "text": "Dari situlah penonton Tionghoa spontan menyebutnya Sampyong: Sam berarti tiga, dan Pyong berarti pukulan! Rotannya sepanjang enam puluh sentimeter khusus mengenai betis belakang.",
+          "startSec": 34.3,
+          "endSec": 45.2
+        }
+      ]
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Dipimpin wasit bernama Malandang dan diiringi kendang pencak, tradisi ini dulunya lekat dengan syukur panen serta ikhtiar budaya meminta hujan saat kemarau.",
+      "startSec": 45.6,
+      "voStartSec": 45.7,
+      "voEndSec": 56.6,
+      "endSec": 57.0,
+      "phrases": [
+        {
+          "text": "Dipimpin wasit bernama Malandang dan diiringi kendang pencak, tradisi ini dulunya lekat dengan syukur panen serta ikhtiar budaya meminta hujan saat kemarau.",
+          "startSec": 45.7,
+          "endSec": 56.6
+        }
+      ]
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Bukan sekadar adu kuat, tapi seni penuh sportivitas dan doa bumi, budaya Majalengka mah unik pisan atuh! Akang dan teteh pernah nonton Sampyong? Komen ya!",
+      "startSec": 57.0,
+      "voStartSec": 57.1,
+      "voEndSec": 68.0,
+      "endSec": 68.4,
+      "phrases": [
+        {
+          "text": "Bukan sekadar adu kuat, tapi seni penuh sportivitas dan doa bumi, budaya Majalengka mah unik pisan atuh! Akang dan teteh pernah nonton Sampyong? Komen ya!",
+          "startSec": 57.1,
+          "endSec": 68.0
+        }
+      ]
+    },
+    {
+      "id": "beat12_outro",
+      "text": "",
+      "startSec": 68.4,
+      "voStartSec": 68.4,
+      "voEndSec": 68.4,
+      "endSec": 72.2,
+      "phrases": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep28",
+  "slug": "ep28_bendung_rentang_jatitujuh",
+  "compositionId": "MajalengkalogiEp28",
+  "outputName": "majalengkalogi_ep28_bendung_rentang_jatitujuh_final.mp4",
+  "maxDurationSec": 80.0,
+  "brand": "MAJALENGKALOGI",
+  "pillTag": "DI MAJALENGKA,",
+  "pillOutro": "DI MAJALENGKA, ...",
+  "tagline": "Ilmu & cerita tentang Majalengka.",
+  "ctaQuestion": "Akang dan teteh sudah tahu kalau pintu air raksasa Bendung Rentang ada di Jatitujuh Majalengka? Komen ya!",
+  "sourcesText": "Sumber data: Kementerian PUPR (BBWS Cimanuk-Cisanggarung) · Pemkab Majalengka · OpenStreetMap & OSRM",
+  "attributionLine1": "Citra: Esri World Imagery · Sungai Cimanuk & Bendung Rentang, Desa Panongan, Jatitujuh: © OSM (ODbL)",
+  "attributionLine2": "Bendung Rentang · Desa Panongan, Jatitujuh (-6.6632, 108.2248) · Dibangun 1911–1916 · ±90.000 ha Sawah",
+  "geminiTtsModel": "gemini-3.1-flash-tts-preview",
+  "geminiTtsStyle": "Gaya narator perempuan halus, lembut, santai, penuh wawasan sejarah infrastruktur air dalam Bahasa Indonesia percakapan natural (~70 detik). Selingan Sunda Majalengka ringan (teh, mah, luar biasa pisan atuh, akang dan teteh) dibacakan lembut menyatu alami.",
+  "geminiVoiceName": "Despina",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... pintu air raksasa berusia lebih dari seabad yang menghidupi puluhan ribu hektare sawah lumbung padi Pantura ternyata ada di Majalengka!",
+      "ttsText": "Tahu nggak... pintu air raksasa berusia lebih dari seabad yang menghidupi puluhan ribu hektare sawah lumbung padi Pantura ternyata ada di Majalengka!",
+      "ttsStyle": "Pembuka lembut penuh rasa takjub sejarah; jeda napas halus di titik tiga."
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Namanya Bendung Rentang di Desa Panongan, Kecamatan Jatitujuh, berdiri gagah membendung aliran besar Sungai Cimanuk di utara Majalengka.",
+      "ttsText": "Namanya Bendung Rentang di Desa Panongan, Kecamatan Jatitujuh, berdiri gagah membendung aliran besar Sungai Cimanuk di utara Majalengka.",
+      "ttsStyle": "Penunjuk peta tegas lembut; jelas pada Bendung Rentang, Panongan, Jatitujuh, Sungai Cimanuk."
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Bendung bersejarah ini teh mulai dibangun era kolonial Belanda sejak 1911 dan resmi beroperasi tahun 1916, lalu dimodernisasi jadi bendung gerak baru pada 1982!",
+      "ttsText": "Bendung bersejarah ini teh mulai dibangun era kolonial Belanda sejak seribu sembilan ratus sebelas dan resmi beroperasi tahun seribu sembilan ratus enam belas, lalu dimodernisasi jadi bendung gerak baru pada seribu sembilan ratus delapan puluh dua!",
+      "ttsStyle": "Nada sejarah teknik yang jernih; selingan 'teh' meluncur lembut alami, jelas pada 1911, 1916, 1982."
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Perannya luar biasa vital: menyalurkan air Sungai Cimanuk untuk mengairi sekitar delapan puluh tujuh ribu hingga sembilan puluh ribu hektare sawah!",
+      "ttsText": "Perannya luar biasa vital: menyalurkan air Sungai Cimanuk untuk mengairi sekitar delapan puluh tujuh ribu hingga sembilan puluh ribu hektare sawah!",
+      "ttsStyle": "Nada kagum angka besar; jelas pada 87.000 hingga 90.000 hektare."
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Saluran irigasinya membentang melintasi tiga kabupaten sekaligus, dari Majalengka, Cirebon, sampai lumbung padi raksasa di Kabupaten Indramayu.",
+      "ttsText": "Saluran irigasinya membentang melintasi tiga kabupaten sekaligus, dari Majalengka, Cirebon, sampai lumbung padi raksasa di Kabupaten Indramayu.",
+      "ttsStyle": "Nada geografis mengalir; jelas pada Majalengka, Cirebon, Indramayu."
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Lebih dari seratus tahun menjaga ketahanan pangan Pantura, Bendung Rentang Jatitujuh mah berjasa pisan atuh! Akang dan teteh sudah tahu lokasinya? Komen ya!",
+      "ttsText": "Lebih dari seratus tahun menjaga ketahanan pangan Pantura, Bendung Rentang Jatitujuh mah berjasa pisan atuh! Akang dan teteh sudah tahu lokasinya? Komen ya!",
+      "ttsStyle": "Penutup hangat bangga; 'mah berjasa pisan atuh' meluncur lembut alami."
+    }
+  ]
+}

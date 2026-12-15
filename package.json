@@ -1,0 +1,22 @@
+{
+  "name": "majalengkalogi-dokumenter",
+  "version": "1.0.0",
+  "description": "Dokumenter Peta Satelit 3D & Edukasi Lokal Majalengkalogi (@majalengkalogi) — VO Cewek Halus Santai Gemini TTS (Despina)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "tts": "python tools/buat_audio_gemini_tts.py --episode ep01",
+    "captions": "python tools/transkrip_captions.py --episode ep01",
+    "flow:ep01": "python tools/jalankan_pipeline.py --episode ep01",
+    "cek": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.535",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.535"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.9.3"
+  }
+}

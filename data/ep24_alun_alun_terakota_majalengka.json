@@ -1,0 +1,56 @@
+{
+  "episodeId": "ep24",
+  "slug": "ep24_alun_alun_terakota_majalengka",
+  "compositionId": "MajalengkalogiEp24",
+  "outputName": "majalengkalogi_ep24_alun_alun_terakota_majalengka_final.mp4",
+  "maxDurationSec": 80.0,
+  "brand": "MAJALENGKALOGI",
+  "pillTag": "DI MAJALENGKA,",
+  "pillOutro": "DI MAJALENGKA, ...",
+  "tagline": "Ilmu & cerita tentang Majalengka.",
+  "ctaQuestion": "Akang dan teteh paling suka nongkrong sore di sudut mana Alun-Alun Majalengka? Komen ya!",
+  "sourcesText": "Sumber data: Pemprov Jawa Barat · Pemkab Majalengka · OpenStreetMap",
+  "attributionLine1": "Citra: Esri World Imagery · Jantung Kota Majalengka (Alun-Alun, Masjid Al-Imam, Pendopo): © OSM (ODbL)",
+  "attributionLine2": "Alun-Alun Majalengka (-6.8364, 108.2275) · Revitalisasi Terakota (Resmi 21 Apr 2021 · Rp18 M)",
+  "geminiTtsModel": "gemini-3.1-flash-tts-preview",
+  "geminiTtsStyle": "Gaya narator perempuan halus, lembut, santai, hangat dan bangga pada tata kota modern berbasis budaya lokal dalam Bahasa Indonesia percakapan natural (~70 detik). Selingan Sunda Majalengka ringan (teh, mah, betah pisan atuh, akang dan teteh) dibacakan lembut menyatu alami.",
+  "geminiVoiceName": "Despina",
+  "scenes": [
+    {
+      "id": "beat01_hook",
+      "text": "Tahu nggak... kenapa Alun-Alun Majalengka sekarang warnanya didominasi nuansa merah bata yang estetik banget dan beda dari kota lain?",
+      "ttsText": "Tahu nggak... kenapa Alun-Alun Majalengka sekarang warnanya didominasi nuansa merah bata yang estetik banget dan beda dari kota lain?",
+      "ttsStyle": "Pembuka lembut hangat & penasaran; jeda napas halus di titik tiga."
+    },
+    {
+      "id": "beat02_lokasi",
+      "text": "Jawabannya adalah konsep terakota! Setelah direvitalisasi dengan anggaran sekitar delapan belas miliar rupiah, wajah barunya resmi dibuka pada 21 April 2021.",
+      "ttsText": "Jawabannya adalah konsep terakota! Setelah direvitalisasi dengan anggaran sekitar delapan belas miliar rupiah, wajah barunya resmi dibuka pada dua puluh satu April dua ribu dua puluh satu.",
+      "ttsStyle": "Nada informatif segar; jelas pada terakota, delapan belas miliar rupiah, dan 21 April 2021."
+    },
+    {
+      "id": "beat03_fakta",
+      "text": "Pemilihan material tanah liat terakota ini teh bukan sekadar estetika, tapi mengangkat roh budaya tanah dan tradisi genteng Jatiwangi kebanggaan Majalengka!",
+      "ttsText": "Pemilihan material tanah liat terakota ini teh bukan sekadar estetika, tapi mengangkat roh budaya tanah dan tradisi genteng Jatiwangi kebanggaan Majalengka!",
+      "ttsStyle": "Nada bangga budaya lokal; selingan 'teh' meluncur lembut alami."
+    },
+    {
+      "id": "beat04_detail",
+      "text": "Letaknya pun ikonik menyatu dengan tata ruang klasik kota: diapit Pendopo Bupati di satu sisi dan Masjid Agung Al-Imam bersejarah di sisi barat.",
+      "ttsText": "Letaknya pun ikonik menyatu dengan tata ruang klasik kota: diapit Pendopo Bupati di satu sisi dan Masjid Agung Al-Imam bersejarah di sisi barat.",
+      "ttsStyle": "Nada tenang rapi menjelaskan tata kota; jelas pada Pendopo Bupati dan Masjid Agung Al-Imam."
+    },
+    {
+      "id": "beat05_konteks",
+      "text": "Dilengkapi lapangan rumput sintetis, tribun amphiteater, air mancur, dan jalur pedestrian, alun-alun ini jadi ruang kumpul favorit warga dari sore sampai malam.",
+      "ttsText": "Dilengkapi lapangan rumput sintetis, tribun amphiteater, air mancur, dan jalur pedestrian, alun-alun ini jadi ruang kumpul favorit warga dari sore sampai malam.",
+      "ttsStyle": "Nada hangat akrab menggambarkan suasana sore warga."
+    },
+    {
+      "id": "beat06_penutup",
+      "text": "Identitas lokal berpadu desain ruang publik modern, nongkrong di Alun-Alun Majalengka mah betah pisan atuh! Akang dan teteh suka sudut mananya? Komen ya!",
+      "ttsText": "Identitas lokal berpadu desain ruang publik modern, nongkrong di Alun-Alun Majalengka mah betah pisan atuh! Akang dan teteh suka sudut mananya? Komen ya!",
+      "ttsStyle": "Penutup hangat ramah; 'mah betah pisan atuh' meluncur lembut alami."
+    }
+  ]
+}
