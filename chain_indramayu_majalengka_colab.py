@@ -156,9 +156,28 @@ def run_majalengkalogi() -> int:
     return rc
 
 
+def ensure_system_deps() -> None:
+    print("\n=== [0/2] Pastikan Node 20+, FFmpeg & Chromium libs siap di VM Colab ===", flush=True)
+    cmd = (
+        "set -e; "
+        "if ! command -v node >/dev/null 2>&1 || [ \"$(node -v | cut -d. -f1 | tr -d v)\" -lt 20 ]; then "
+        "  curl -fsSL https://deb.nodesource.com/setup_20.x | bash - >/dev/null; "
+        "  apt-get install -y -qq nodejs >/dev/null; "
+        "fi; "
+        "apt-get update -qq; "
+        "apt-get install -y -qq ffmpeg unzip libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 "
+        "  libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 "
+        "  libcairo2 fonts-liberation >/dev/null 2>&1 || true; "
+        "apt-get install -y -qq libasound2t64 >/dev/null 2>&1 || apt-get install -y -qq libasound2 >/dev/null 2>&1 || true; "
+        "echo \"System OK: Node $(node -v) | npm $(npm -v) | ffmpeg $(ffmpeg -version | head -n 1)\""
+    )
+    subprocess.run(["bash", "-lc", cmd], check=True)
+
+
 def main() -> None:
     assert (MYDRIVE / "Ciayumajakuninglogi").is_dir(), "Drive belum ter-mount di /content/drive/MyDrive!"
     shutil.rmtree("/content/kuninganologi", ignore_errors=True)
+    ensure_system_deps()
     rc1 = run_indramayulogi()
     rc2 = run_majalengkalogi()
     print(f"\n=== AUTO-CHAIN COMPLETE | Indramayulogi rc={rc1} | Majalengkalogi rc={rc2} ===", flush=True)
